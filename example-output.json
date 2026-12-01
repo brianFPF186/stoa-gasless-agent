@@ -1,0 +1,31 @@
+{
+  "market": {
+    "ethUsd": 1658.87,
+    "fearAndGreed": {
+      "label": "Extreme fear",
+      "value": 9
+    },
+    "token": {
+      "cmcRiskLabel": "safe",
+      "name": "Global Dollar",
+      "pools": 10,
+      "priceUsd": 0.997754,
+      "symbol": "USDG"
+    },
+    "usdgUsd": 0.999911
+  },
+  "note": "Real response (HTTP 200) from GET https://stoadex.com/api/v1/services/example/brief?token=<USDG> with a valid X-Stoa-Pay stoa3009 header, after payment tx 0x01d00cf7b6\u2026c21354. Market figures are the service's own CoinMarketCap context from that moment.",
+  "safety": {
+    "chain": "robinhood",
+    "symbol": "USDG",
+    "test": {
+      "buyOk": true,
+      "buyTaxPct": 0,
+      "roundTripPct": -0.05,
+      "sellOk": true,
+      "sellTaxPct": 0
+    },
+    "verdict": "ok"
+  },
+  "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+}
